@@ -13,7 +13,7 @@ public class InfoController {
         Map<String, Object> response = new HashMap<>();
         response.put("status", "OK");
         response.put("version", "1.0.0");
-        response.put("message", "ServiceHub API is running");
+        response.put("message", "ServiceHub API operacional");
         return response;
     }
 }
