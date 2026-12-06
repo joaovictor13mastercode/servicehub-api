@@ -10,10 +10,10 @@ import org.springframework.web.bind.annotation.RestController;
 public class InfoController {
 
     @GetMapping("/api/v1/info")
-    public ResponseEntity> getInfo() {
+    public Map<String, String> getInfo() {
         Map<String, String> response = new HashMap<>();
         response.put("status", "OK");
         response.put("version", "1.0.0");
-        return ResponseEntity.ok(response);
+        return response;
     }
 }
